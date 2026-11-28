@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you use IMPACT in your research, please cite the software and the relevant application paper and original data sources. Record the version or Git commit used."
+title: "IMPACT: Integrated Modeling of Policy, Adoption, and Coupled Transitions"
+type: software
+authors:
+  - family-names: Casper
+    given-names: Devon
+license: MIT
+abstract: >-
+  IMPACT is a computational framework for evaluating how policy interventions
+  influence human behavior, producer decisions, and environmental outcomes through
+  dynamic systems modeling, Monte Carlo simulation, and sensitivity analysis.
+  Its initial application examines the environmental implications of reducing
+  the price premium on sustainably produced groceries.
+keywords:
+  - environmental economics
+  - sustainability
+  - policy simulation
+  - human-environment systems
+  - adoption diffusion
+  - producer transitions
+  - life cycle assessment
+  - Monte Carlo simulation
+  - sensitivity analysis
+# Add repository-code, version, date-released, and doi when the corresponding
+# repository URL, release tag, release date, and archival DOI are confirmed.
+# Add preferred-citation for the application paper after its citation is established.
